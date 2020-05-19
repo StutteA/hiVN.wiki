@@ -1,3 +1,4 @@
+* [Games using hiVN](https://github.com/StutteA/hiVN/wiki/Games-using)
 * [Getting started](https://github.com/StutteA/hiVN/wiki/Get-started)
 * [List of nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes)
 * Customizing
