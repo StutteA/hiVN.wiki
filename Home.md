@@ -7,5 +7,8 @@ https://github.com/StutteA/hiVN/wiki/Get-started
 To read about the nodes:
 https://github.com/StutteA/hiVN/wiki/List-of-nodes
 
-If you want to create your own nodes or , check out this one:
+If you want to write your own nodes:
 https://github.com/StutteA/hiVN/wiki/Writing-nodes
+
+Writing your own reader:
+https://github.com/StutteA/hiVN/wiki/Reader
