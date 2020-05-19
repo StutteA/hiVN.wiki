@@ -72,8 +72,7 @@ Calls the event with the name chosen. Read more about events ![here]().
 ### Subgraph
 ![Image of subgraphnode](https://user-images.githubusercontent.com/64695616/82312239-13537680-99c7-11ea-95c0-b4c47c2e3740.png)
 
-Goes into a subgraph. Subgraphs are very useful for staying organised. A subgraph has to be of type DialogueGraph.
-
+Goes into a subgraph. Subgraphs are very useful for staying organised.
 
 
 Note: sample assets from [Liah](https://liah0227.itch.io/) and [Konett](https://konett.itch.io/)
