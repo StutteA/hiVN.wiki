@@ -32,11 +32,16 @@ Download this as a zip. Then extract that zip into your Unity assets. You can al
 
 ## Creating a MasterGraph and adding your first nodes.
 ![Creating a MasterGraph](https://user-images.githubusercontent.com/64695616/82329119-1f4c3200-99e1-11ea-97f0-0fd8353f0796.png)
+
 Doubleclick the asset created to open it in the graph editor. In the inspector you can see the a list of nodes, a list of variables and a list of textvariables. 
 
 I recommend you to open the Scene called "Scene" now. In it you have the default reader all set up for you.
 
-Now add the node "Start", find it under basic. In each graph you need to have one StartNode. No more, no less. 
+Now add the node "Start", you find it under basic. In each graph you need to have one StartNode. No more, no less. 
 After the start node you can put out whatever nodes you like. There is a thing to keep in mind though; every output port **need to be connected to an input port**. If you don't then you will get errors thrown at you. Now how do you stop the chain? You add the stop node.
 
-Press the play button and there you are. You can click the screen or buttons to proceed through the dialogue.
+To use, for example, the dialogue or show character node you need to have created a character. Here is how you do it:
+
+![Adding character](https://user-images.githubusercontent.com/64695616/82340169-3134d180-99ef-11ea-9e74-32c06d499d0c.png)
+
+Press the play button and there you are. You can click the screen or buttons to proceed through the dialogue. Quickest way to understand what is going on is to simply experiment and see what you can do.
