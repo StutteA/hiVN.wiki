@@ -8,11 +8,11 @@ You can:
 * Create custom readers
 
 
-[See games using this](https://github.com/StutteA/hiVN/wiki/Games-using)
+[Games using this](https://github.com/StutteA/hiVN/wiki/Games-using)
 
 [Get started](https://github.com/StutteA/hiVN/wiki/Get-started) 
 
-[Read about the nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes) 
+[Read about all nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes) 
 
 [Write your own nodes](https://github.com/StutteA/hiVN/wiki/Writing-nodes) 
 
