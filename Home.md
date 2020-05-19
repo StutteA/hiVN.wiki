@@ -11,4 +11,4 @@ If you want to write your own nodes:
 https://github.com/StutteA/hiVN/wiki/Writing-nodes
 
 Writing your own reader:
-https://github.com/StutteA/hiVN/wiki/Reader
+https://github.com/StutteA/hiVN/wiki/Custom-reader
