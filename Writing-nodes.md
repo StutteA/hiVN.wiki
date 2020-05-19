@@ -189,7 +189,9 @@ And here is how it should look when you add it into a graph:
 
 ![Example node](https://user-images.githubusercontent.com/64695616/82334331-1ca10b00-99e8-11ea-8603-b2af1682a5fd.png)
 
-I'm not going to lie. It is really ugly, so let's make it look a bit better by adding a TextArea to the string (that is less about writing the actual node, and more about editor/nodeeditor scripting). Here is the final code: 
+I'm not going to lie. It is really ugly, so let's make it look a bit better by adding a TextArea to the string (that is less about writing the actual node, and more about editor/nodeeditor scripting).
+A quality of life thing we can add is a custom node menu. They change what the button that you create the node with says. Read about custom node menus [here](https://github.com/Siccity/xNode/wiki/Nodes#tips). 
+Here is the final code: 
 ```c#
 using System.Collections;
 using System.Collections.Generic;
@@ -198,6 +200,7 @@ using XNode;
 
 namespace hiVN
 {
+    [CreateNodeMenu("ExampleNode")]
     public class ExampleNode : BaseNode
     {
         [Input] public bool prev;
