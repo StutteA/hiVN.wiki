@@ -81,6 +81,9 @@ A good thing to do is to add a check to see if read is null. Or you can just sma
 In this case, you don't want to stop at the "change variable" node. You want to continue to the next text/dialogue node.
 So let's add that to the function. Here is all the code: 
 ```c#
+using System;
+using UnityEngine;
+
 public class GraphReader : MonoBehaviour
 {
     public MasterGraph graph;
