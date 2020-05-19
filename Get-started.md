@@ -1,0 +1,1 @@
+Getting started is incredibly simple if you just want to make a visual novel.
