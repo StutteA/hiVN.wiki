@@ -7,8 +7,13 @@ You can:
 * Create custom nodes
 * Create custom readers
 
+
 [See games using this](https://github.com/StutteA/hiVN/wiki/Games-using)
-[Get started, go here](https://github.com/StutteA/hiVN/wiki/Get-started)
-[Read about the nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes)
-[Write your own nodes](https://github.com/StutteA/hiVN/wiki/Writing-nodes)
-[Writing your own reader](https://github.com/StutteA/hiVN/wiki/Custom-reader)
+
+[Get started, go here](https://github.com/StutteA/hiVN/wiki/Get-started) 
+
+[Read about the nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes) 
+
+[Write your own nodes](https://github.com/StutteA/hiVN/wiki/Writing-nodes) 
+
+[Writing your own reader](https://github.com/StutteA/hiVN/wiki/Custom-reader) 
