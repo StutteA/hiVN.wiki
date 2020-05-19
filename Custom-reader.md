@@ -43,7 +43,7 @@ public void Next()
 }
 ```
 
-So now we have a variable read, that contains what the node has returned. The system is made so that every node either returns their own special class or null. To see what each node return then have a look [here](https://github.com/StutteA/hiVN/wiki/Node-returns). Let's make this read data from a TextReturn.
+So now we have a variable read, that contains what the node has returned. The system is made so that every node either returns their own special class or null. To see what each node returns then have a look [here](https://github.com/StutteA/hiVN/wiki/Node-returns). Let's make this read data from a TextReturn.
 To check what class read is write "read is TextReturn". That will return true if read is a TextReturn. Here is how the code should look when we have added a check to see if read is a TextReturn:
 ```c#
 public void Next()
