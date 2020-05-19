@@ -10,7 +10,7 @@ You can:
 
 [See games using this](https://github.com/StutteA/hiVN/wiki/Games-using)
 
-[Get started, go here](https://github.com/StutteA/hiVN/wiki/Get-started) 
+[Get started](https://github.com/StutteA/hiVN/wiki/Get-started) 
 
 [Read about the nodes](https://github.com/StutteA/hiVN/wiki/List-of-nodes) 
 
