@@ -234,6 +234,7 @@ namespace hiVN
 And here is how it should look now:
 
 ![Better version of example node](https://user-images.githubusercontent.com/64695616/82335307-6f2ef700-99e9-11ea-9946-9071634af3a9.png)
+
 Waaay better.
 
 That's it for writing your own nodes! You can read more about custom node editors in xNode [here](https://github.com/Siccity/xNode/wiki/Node-Editors) and more about nodes in xNode [here](https://github.com/Siccity/xNode/wiki/Nodes)
