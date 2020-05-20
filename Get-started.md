@@ -17,7 +17,7 @@ A graph contains all of the nodes and the connections between them. You put out 
 The hiVN system uses a class called DialogueGraph as base has the classes SubGraph and MasterGraph. Mastergraph contains variables and textvariables that can be used by nodes or the reader.
 
 ### Reader
-A reader is what does the fancy stuff. It takes the data from the graphs and put's it onto the screen, or into the scene. If you want to change how text and other things are displayed then you probably want to write a [custom reader](https://github.com/StutteA/hiVN/wiki/Custom-reader)
+A reader is what does the fancy stuff. It takes the data from the graphs and put's it onto the screen, or into the scene. If you want to change how text and other things are displayed then you probably want to write a [custom reader](https://github.com/StutteA/hiVN/wiki/Custom-reader).
 
 ### Variables and TextVariables
 A Variable is used to keep track of what has happened in the past, and used to go to different dialogue branches.
