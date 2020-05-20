@@ -28,3 +28,9 @@ When you want to go to the next node you first have to set the nodes int answer 
 Used for setting the background. Returned by the background node. It contains:
 * A Sprite named sprite. This is the sprite that has been selected in the node.
 
+### string
+This is reserved for the end node. When it is returned by the end node it contains this: "__EndNode".
+
+
+
+
