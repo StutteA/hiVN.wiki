@@ -16,4 +16,6 @@ There are a bunch of fields which are public and are required by the default rea
   * A Button List named buttons. This are all the buttons instantiated by the reader when returned a ChoiceReturned. When a button is pressed all of the items are destroyed and the list cleared.
 
 
-Note: sample assets from Liah and Konett, and music from youtubes audio library.
+
+
+Note: sample assets from [Liah](https://liah0227.itch.io/) and [Konett](https://konett.itch.io/), and music from youtubes audio library.
