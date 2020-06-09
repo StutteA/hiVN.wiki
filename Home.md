@@ -6,6 +6,7 @@ You can:
 * Use the premade reader and scene to get creating immediately
 * Create custom nodes
 * Create custom readers
+* Easily implement it into your game
 
 
 [Games using this](https://github.com/StutteA/hiVN/wiki/Games-using)
