@@ -29,7 +29,7 @@ Used for setting the background. Returned by the background node. It contains:
 * A Sprite named sprite. This is the sprite that has been selected in the node.
 
 ### string
-This is reserved for the end node. When it is returned by the end node it contains this: "__EndNode".
+This is reserved for special things, like the end node or the save node. When it is returned by the end node it contains  "__EndNode" an it contains "__Save" when it is returned from the save node.
 
 
 
